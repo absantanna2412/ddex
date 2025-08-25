@@ -1,0 +1,72 @@
+DDEX:
+  version: 25.08
+  cronSchedule: false
+server:
+  port: 8080
+  servlet.context-path: /ddex
+
+spring:
+  jpa:
+    show-sql: false
+    sql:
+      init:
+        encoding: UTF-8
+    properties:
+      hibernate:
+        format_sql: true
+        #          ddl-auto: none
+        #          ddl-auto: validate
+        enable_lazy_load_no_trans: true
+  #    database-platform: org.hibernate.dialect.Oracle10gDialect
+  datasource:
+    username: DESKTOP
+    password: DESKTOP
+#    url: jdbc:p6spy:oracle:thin:@192.168.3.193:1521/ABR_abrdth.subprivbdprd.vcnabramusoci.oraclevcn.com
+#    driver-class-name: com.p6spy.engine.spy.P6SpyDriver
+    url: jdbc:oracle:thin:@192.168.3.193:1521/ABR_abrdth.subprivbdprd.vcnabramusoci.oraclevcn.com
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+    hikari:
+      connection-timeout: 20000
+      minimum-idle: 1
+      maximum-pool-size: 2
+      idle-timeout: 10000
+      max-lifetime: 1000
+      auto-commit: true
+      leak-detection-threshold: 60000
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  security:
+    user:
+      name: developer@abramus.org.br
+      password: DireitoLevadoASerio
+#  mail:
+#    host: smtp.office365.com
+#    port: 587
+#    username: developer@abramus.org.br
+#    password: "@Abramus01"
+#    properties:
+#      mail:
+#        smtp:
+#          from: developer@abramus.org.br
+#          auth: true
+#          starttls:
+#            enable: true
+springdoc:
+  show-actuator: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info, metrics, loggers, env, beans, prometheus, openapi, swagger-ui
+  endpoint:
+    health:
+      show-details: always
+  metrics:
+    enable:
+      all: true
+#sentry:
+#  dsn: https://952f50d392804a92aa2803f170dbe8a1@o4504005830377472.ingest.us.sentry.io/4505285321228288
+#  traces-sample-rate: 0.1
+#  release: 24.06.11
+#  environment: production
