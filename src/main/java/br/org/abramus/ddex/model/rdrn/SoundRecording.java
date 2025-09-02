@@ -59,5 +59,11 @@ public class SoundRecording {
      */
     @XmlElement(name = "SoundRecordingType")
     private SoundRecordingType soundRecordingType;
+    
+    /**
+     * Detalhes dos territórios em que a gravação sonora está disponível para venda e/ou distribuição ao público em geral.
+     */
+    @XmlElement(name = "CommercialAvailbility")
+    private CommercialAvailbility commercialAvailbility;
 
 }
