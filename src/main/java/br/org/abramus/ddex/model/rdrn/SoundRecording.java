@@ -73,4 +73,25 @@ public class SoundRecording {
     @XmlElement(name = "SampledSoundRecording")
     private List<SampledSoundRecording> sampledSoundRecording;
 
+    /**
+     * Código do idioma da performance.
+     */
+    @XmlAttribute(name = "LanguageOfPerformance")
+    private String languageOfPerformance;
+
+    /**
+     * Duração da gravação sonora (usando o formato ISO 8601 PT[[hhH]mmM]ssS).
+     */
+    @XmlAttribute(name = "Duration")
+    private String duration;
+    
+    /**
+     * Um Composto contendo detalhes de uma ou mais Coleções. A Coleção referenciada deve ser do tipo 
+     * CollectionType AudioChapter. (Nota: este Composto não é necessário para comunicação com Empresas 
+     * de Licenciamento de Música, mas está incluído nesta Mensagem para manter a compatibilidade com o 
+     * Padrão de Conjunto de Mensagens de Notificação de Lançamento.)
+     */
+    @XmlElement(name = "SoundRecordingCollectionReferenceList")
+    private SoundRecordingCollectionReferenceList soundRecordingCollectionReferenceList;
+
 }
