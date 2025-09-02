@@ -10,7 +10,6 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.util.List;
-import java.util.Map;
 
 @Data
 @NoArgsConstructor
@@ -93,5 +92,11 @@ public class SoundRecording {
      */
     @XmlElement(name = "SoundRecordingCollectionReferenceList")
     private SoundRecordingCollectionReferenceList soundRecordingCollectionReferenceList;
+    
+    /**
+     * Identificadores da gravação sonora, como ISRC, número de catálogo e identificadores proprietários.
+     */
+    @XmlElement(name = "SoundRecordingId")
+    private List<SoundRecordingId> soundRecordingId;
 
 }

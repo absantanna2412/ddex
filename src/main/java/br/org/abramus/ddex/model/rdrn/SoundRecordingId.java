@@ -18,15 +18,27 @@ import java.util.List;
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class SoundRecordingId {
 
+    /**
+     * Indica se o identificador foi substituído.
+     */
     @XmlAttribute(name = "IsReplaced")
     private boolean isReplaced;
 
+    /**
+     * Código ISRC (International Standard Recording Code) que identifica unicamente a gravação sonora.
+     */
     @XmlElement(name = "ISRC", required = true)
     private String ISRC;
 
+    /**
+     * Número de catálogo atribuído à gravação sonora.
+     */
     @XmlElement(name = "CatalogNumber")
     private CatalogNumber catalogNumber;
 
+    /**
+     * Lista de identificadores proprietários associados à gravação sonora.
+     */
     @XmlElement(name="ProprietaryId")
     private List<ProprietaryId> proprietaryId;
 
