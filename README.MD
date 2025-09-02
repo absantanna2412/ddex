@@ -2,6 +2,11 @@
 
 Este projeto é uma aplicação Java baseada no framework Spring Boot, desenvolvida para processar mensagens no formato DDEX. Ele utiliza Maven como gerenciador de dependências e segue uma arquitetura modular para facilitar a manutenção e escalabilidade.
 
+##Documentação DDEX
+- **Recording Data and Rights Notification** :   https://rdrn.ddex.net/recording-data-and-rights-notification/
+- **DDEX Data Dictionary RDRN-15**: https://service.ddex.net/dd/DD-RDRN-15/
+- **INDEX RDRN-15**: https://service.ddex.net/dd/DD-RDRN-15/dd/index.html 
+
 ## Tecnologias Utilizadas
 
 - **Java**: Linguagem principal do projeto.

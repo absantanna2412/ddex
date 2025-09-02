@@ -1,5 +1,8 @@
 package br.org.abramus.ddex.exception.erros;
 
+import lombok.Getter;
+
+@Getter
 public class AbramusBussinesException extends RuntimeException {
     private final String title;
     private final String detail;
@@ -8,13 +11,5 @@ public class AbramusBussinesException extends RuntimeException {
         super(title);
         this.title = title;
         this.detail = detail;
-    }
-
-    public String getTitle() {
-        return title;
-    }
-
-    public String getDetail() {
-        return detail;
     }
 }

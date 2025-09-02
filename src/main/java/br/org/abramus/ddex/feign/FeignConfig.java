@@ -14,10 +14,7 @@ public class FeignConfig {
 
     @Bean
     public Request.Options requestOptions() {
-        return new Request.Options(
-                600000,
-                600000
-        );
+        return new Request.Options(60000, 300000);
     }
 
 

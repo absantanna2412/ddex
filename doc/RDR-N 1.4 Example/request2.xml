@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<mlc:RequestSoundRecordingInformationMessage xmlns:mlc="http://ddex.net/xml/mlc/14" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:avs="http://ddex.net/xml/avs/avs" xs:schemaLocation="http://ddex.net/xml/mlc/14 http://service.ddex.net/xml/mlc/14/music-licensing-companies.xsd" LanguageAndScriptCode="en">
+    <MessageHeader>
+        <MessageId>20200228103641704</MessageId>
+        <MessageSender>
+            <PartyId>PADPIDA2019092003I</PartyId>
+            <PartyName>
+                <FullName>IFPI BE</FullName>
+            </PartyName>
+        </MessageSender>
+        <MessageRecipient>
+            <PartyId>PADPIDA2019062107O</PartyId>
+            <PartyName>
+                <FullName>Repertoire Data Exchange Limited</FullName>
+            </PartyName>
+        </MessageRecipient>
+        <MessageCreatedDateTime>2020-02-28T10:36:41</MessageCreatedDateTime>
+    </MessageHeader>
+    <RequestedSoundRecording>
+        <SoundRecordingId>
+            <ISRC>JMK402000020</ISRC>
+        </SoundRecordingId>
+    </RequestedSoundRecording>
+</mlc:RequestSoundRecordingInformationMessage>
