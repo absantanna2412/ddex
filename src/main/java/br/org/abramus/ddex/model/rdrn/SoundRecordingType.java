@@ -18,16 +18,73 @@ import java.util.List;
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class SoundRecordingType {
 
-    @XmlAttribute(name ="Namespace")
+    @XmlAttribute(name = "Namespace")
     private String namespace;
 
-    @XmlAttribute(name ="UserDefinedValue")
+    @XmlAttribute(name = "UserDefinedValue")
     private String userDefinedValue;
 
-    @XmlElement(name="IsArtistRelated")
+    @XmlElement(name = "IsArtistRelated")
     private Boolean isArtistRelated;
 
-    @XmlElement(name="SoundRecordingId")
-    private List<SoundRecordingId> soundRecordingId; //TODO Confirmar mapeamento
+    @XmlElement(name = "SoundRecordingId", required = true)
+    private List<SoundRecordingId> soundRecordingId;
+
+    @XmlElement(name = "AssociatedSoundRecordingId")
+    private List<SoundRecordingId> associatedSoundRecordingId;
+
+    @XmlElement(name = "MusicalWorkId")
+    private List<MusicalWorkId> musicalWorkId;
+
+    @XmlElement(name = "ResourceReference")
+    private String resourceReference;
+
+    @XmlElement(name = "ReferenceTitle")
+    private ReferenceTitle referenceTitle;
+
+    @XmlElement(name = "VersionType")
+    private VersionType versionType;
+
+    @XmlElement(name = "OriginalPurpose")
+    private OriginalPurpose originalPurpose;
+
+    @XmlElement(name = "InstrumentationDescription")
+    private InstrumentationDescription instrumentationDescription;
+
+    @XmlElement(name = "Keywords")
+    private Keywords keywords;
+
+    @XmlElement(name = "Synopsis")
+    private Synopsis synopsis;
+
+    @XmlElement(name = "IsMedley")
+    private Boolean isMedley;
+
+    @XmlElement(name = "IsPotpourri")
+    private Boolean isPotpourri;
+
+    @XmlElement(name = "IsInstrumental")
+    private Boolean isInstrumental;
+
+    @XmlElement(name = "IsBackground")
+    private Boolean isBackground;
+
+    @XmlElement(name = "IsHiddenResource")
+    private Boolean isHiddenResource;
+
+    @XmlElement(name = "IsBonusResource")
+    private Boolean isBonusResource;
+
+    @XmlElement(name = "IsComputerGenerated")
+    private Boolean isComputerGenerated;
+
+    @XmlElement(name = "NoSilenceBefore")
+    private Boolean noSilenceBefore;
+
+    @XmlElement(name = "NoSilenceAfter")
+    private Boolean noSilenceAfter;
+
+    @XmlElement(name = "ContainsSamples")
+    private Boolean containsSamples;
 
 }

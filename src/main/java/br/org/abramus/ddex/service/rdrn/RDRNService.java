@@ -25,10 +25,12 @@ public class RDRNService {
     private final XmlMapper xmlMapper;
 
     /**
-     * Process DDEX RDR-N XML from base64 encoded string
-     * 
-     * @param base64Xml Base64 encoded XML string
-     * @return JSON string representation of the XML
+     * Decodifica uma string Base64 contendo XML, processa o XML e retorna sua representação JSON.
+     *
+     * @param base64Xml String em Base64 contendo o XML
+     * @return String JSON resultante do processamento do XML
+     * @throws IllegalArgumentException se o conteúdo Base64 for inválido
+     * @throws XmlProcessingException se ocorrer erro ao processar o XML
      */
     public String processBase64Xml(String base64Xml) {
         try {
@@ -45,10 +47,14 @@ public class RDRNService {
     }
 
     /**
-     * Process DDEX RDR-N XML from string
-     * 
-     * @param xmlContent XML string
-     * @return JSON string representation of the XML
+     * Processa o conteúdo XML fornecido, convertendo-o para JSON.
+     *
+     * Tenta primeiro desserializar o XML usando JAXB. Se falhar, utiliza o XmlMapper.
+     *
+     * @param xmlContent Conteúdo XML em formato String
+     * @return Representação JSON do objeto desserializado
+     * @throws IllegalArgumentException se o conteúdo XML for nulo ou vazio
+     * @throws XmlProcessingException se ocorrer erro ao processar ou converter o XML
      */
     public String processXml(String xmlContent) {
         if (xmlContent == null || xmlContent.trim().isEmpty()) {

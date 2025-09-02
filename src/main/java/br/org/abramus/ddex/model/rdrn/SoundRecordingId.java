@@ -9,6 +9,8 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
+
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -19,13 +21,13 @@ public class SoundRecordingId {
     @XmlAttribute(name = "IsReplaced")
     private boolean isReplaced;
 
-    @XmlElement(name = "ISRC")
+    @XmlElement(name = "ISRC", required = true)
     private String ISRC;
 
     @XmlElement(name = "CatalogNumber")
-    private CatalogNumber catalogNumber; //TODO Confirmar mapeamento
+    private CatalogNumber catalogNumber;
 
     @XmlElement(name="ProprietaryId")
-    private ProprietaryId proprietaryId;  //TODO Confirmar mapeamento
+    private List<ProprietaryId> proprietaryId;
 
 }
